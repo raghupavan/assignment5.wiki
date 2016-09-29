@@ -21,3 +21,5 @@ https://github.com/raghupavan/assignment5/blob/master/Documentation/2016-09-28%2
 ![](https://github.com/raghupavan/assignment5/blob/master/Documentation/2016-09-28%20(13).png)
 
 ### Some Wire Frame Diagrams for login and signup pages are as below
+![](https://github.com/raghupavan/assignment5/blob/master/Documentation/wire1.PNG)
+![](https://github.com/raghupavan/assignment5/blob/master/Documentation/wire2.PNG)
